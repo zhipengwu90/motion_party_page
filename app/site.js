@@ -2,6 +2,6 @@
 export const site = {
   app: "Motion Party",
   developer: "JTech",
-  email: "support@example.com",
+  email: "nanaimoinfo@gmail.com",
   updated: "November 19, 2026",
 };
