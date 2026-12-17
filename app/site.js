@@ -1,7 +1,7 @@
-// Details shared by every page. Change the contact email here before submitting to the App Store.
+// Details shared by every page.
 export const site = {
   app: "Motion Party",
-  developer: "JTech",
-  email: "nanaimoinfo@gmail.com",
+  developer: "JTech Digital Ltd.",
+  email: "info@jtechlabs.ca",
   updated: "November 19, 2026",
 };
